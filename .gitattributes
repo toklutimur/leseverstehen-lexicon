@@ -1,0 +1,9 @@
+# The build compares generated files byte for byte and writes LF, so every file
+# here is checked out with LF, also on Windows with core.autocrlf=true.
+* text=auto eol=lf
+
+assets/data/lexicon/** text eol=lf
+assets/data/lexiconMeta.json text eol=lf
+src/data/lexiconShards.ts text eol=lf
+scripts/**/*.mjs text eol=lf
+scripts/lexicon/** text eol=lf
